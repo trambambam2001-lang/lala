@@ -1,0 +1,10 @@
+#product-block .wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+#product-block .product {
+    border: 1px solid;
+}

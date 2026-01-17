@@ -1,0 +1,153 @@
+:root {
+    --primary: #16CDE9;
+    --main: #ffffff;
+    --text-color: #000;
+
+    --font-family-base: 'Inter';
+    --font-size-base: 16px;
+    --line-height-base: 19px;
+
+    --spacing-large: 30px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--text-color);
+    background-color: var(--main);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.margin-block {
+    margin-bottom: var(--spacing-large);
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    width: fit-content;
+    padding: 10px;
+    background: var(--primary);
+    border-radius: 30px;
+    outline: unset;
+    border: 1px solid var(--primary);
+    transition: .3s ease-in;
+    cursor: pointer;
+}
+
+.btn * {
+    transition: .3s ease-in;
+}
+
+
+.btn > span {
+    color: var(--main);
+    font-size: 20px;
+}
+
+.btn .circle {
+    background: var(--main);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    width: 40px;
+}
+
+.btn .circle > span {
+    width: 20px;
+    height: 2px;
+    background: var(--primary);
+}
+
+.btn:hover {
+    background: transparent;
+    border:1px solid var(--text-color);
+}
+
+.btn:hover > span {
+    color: var(--text-color);
+}
+
+.btn:hover .circle {
+    background: var(--primary);
+}
+
+.btn:hover .circle  > span {
+    background: var(--main);
+}
+
+.btn.invert {
+    flex-direction: row-reverse;
+}
+
+
+/* header */
+
+header {
+    position: sticky;
+    top: 10px;
+    padding-top: 10px;
+    z-index: 1000;
+}
+
+header .header-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid var(--text-color);
+    padding: 10px;
+    justify-content: space-between;
+    z-index: 100;
+    background-color: #ffffff;
+    position: relative;
+}
+
+
+header .header-wrapper img {
+    width: 100%;
+    max-width: 155x;
+    height: 60px;
+}
+
+footer .footer-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid var(--text-color);
+    padding: 10px;
+    justify-content: center;
+    z-index: 100;
+    background-color: #ffffff;
+    position: relative;
+}
+
+footer .footer-wrapper img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
